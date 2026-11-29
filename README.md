@@ -177,6 +177,10 @@ L'encodeur redonne à l'identique tous les objets réels testés.
 donc la plupart des patchs ne cassent rien. Deux détails non exposés par le moteur sont figés (tableau des jauges,
 nom de leur définition) et pourraient changer avec une grosse mise à jour.
 
+## Licence
+
+Code sous licence [MIT](LICENSE) : tu peux le réutiliser, le modifier et le redistribuer, en gardant la mention de copyright.
+
 ## Avertissement
 
 Projet de fan, non officiel, sans lien avec Gearbox Software, 2K ou Take-Two Interactive.
