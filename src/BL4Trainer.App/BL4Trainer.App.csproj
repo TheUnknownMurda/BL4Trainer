@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>BL4Trainer</AssemblyName>
+    <RootNamespace>BL4Trainer.App</RootNamespace>
+    <ApplicationIcon>Assets\BL4Trainer.ico</ApplicationIcon>
+    <Product>BL4 Trainer</Product>
+    <AssemblyTitle>BL4 Trainer</AssemblyTitle>
+    <Description>Éditeur de sauvegarde, armurerie et trainer pour Borderlands 4</Description>
+    <!-- Garde seulement les textes du framework en français et en anglais (version autonome plus légère). -->
+    <SatelliteResourceLanguages>fr;en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\BL4Trainer.ico" />
+    <Resource Include="Assets\logo-256.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BL4Trainer.Core\BL4Trainer.Core.csproj" />
+  </ItemGroup>
+
+</Project>

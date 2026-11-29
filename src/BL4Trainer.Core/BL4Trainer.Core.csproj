@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="YamlDotNet" Version="16.3.0" />
+  </ItemGroup>
+
+  <!-- Catalogue des armes extrait du jeu (build Steam 26007962), utilisé tant qu'aucun catalogue plus récent n'a été extrait. -->
+  <ItemGroup>
+    <EmbeddedResource Include="weapon_catalog.json" LogicalName="BL4Trainer.Core.weapon_catalog.json" />
+  </ItemGroup>
+
+</Project>

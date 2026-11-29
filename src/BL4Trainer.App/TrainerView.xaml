@@ -1,0 +1,43 @@
+<UserControl x:Class="BL4Trainer.App.TrainerView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Foreground="{StaticResource Fg}">
+  <Grid Margin="28,24,28,20">
+    <Grid.RowDefinitions>
+      <RowDefinition Height="Auto"/>
+      <RowDefinition Height="Auto"/>
+      <RowDefinition Height="*"/>
+      <RowDefinition Height="Auto"/>
+    </Grid.RowDefinitions>
+
+    <StackPanel>
+      <TextBlock Text="Trainer en direct" Style="{StaticResource PageTitle}"/>
+      <TextBlock Text="Triches appliquées dans la partie en cours, en solo. Raccourcis sur le pavé numérique (Verr. Num)."
+                 Style="{StaticResource PageSubtitle}"/>
+    </StackPanel>
+
+    <Border Grid.Row="1" CornerRadius="14" Padding="20,16" Margin="0,0,0,14" BorderBrush="{StaticResource Line}" BorderThickness="1">
+      <Border.Background>
+        <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+          <GradientStop Color="#1F1B10" Offset="0"/>
+          <GradientStop Color="#141821" Offset="0.6"/>
+        </LinearGradientBrush>
+      </Border.Background>
+      <DockPanel>
+        <Border DockPanel.Dock="Right" Width="10" CornerRadius="5" Background="{StaticResource Hazard}" Margin="0,-4,-8,-4"/>
+        <Ellipse x:Name="StateDot" Width="12" Height="12" Margin="0,0,16,0" VerticalAlignment="Center" Fill="{StaticResource Faint}"/>
+        <StackPanel VerticalAlignment="Center">
+          <TextBlock x:Name="StateText" FontFamily="{StaticResource Display}" FontSize="20" FontWeight="SemiBold" Text="Trainer arrêté"/>
+          <TextBlock x:Name="DetailsText" Style="{StaticResource Hint}" Margin="0,2,0,0"/>
+        </StackPanel>
+      </DockPanel>
+    </Border>
+
+    <ScrollViewer Grid.Row="2" VerticalScrollBarVisibility="Auto">
+      <StackPanel x:Name="CheatsPanel" Margin="0,0,8,0"/>
+    </ScrollViewer>
+
+    <TextBlock Grid.Row="3" Style="{StaticResource Hint}" Margin="0,10,0,0"
+               Text="Solo uniquement : tout se met en pause si un autre joueur est dans la partie. Un bip confirme chaque raccourci. Les valeurs d'origine reviennent quand tu désactives une triche ou fermes l'appli."/>
+  </Grid>
+</UserControl>

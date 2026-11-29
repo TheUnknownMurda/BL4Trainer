@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BL4Trainer.App/BL4Trainer.App.csproj" />
+    <Project Path="src/BL4Trainer.Cli/BL4Trainer.Cli.csproj" />
+    <Project Path="src/BL4Trainer.Core/BL4Trainer.Core.csproj" />
+  </Folder>
+</Solution>

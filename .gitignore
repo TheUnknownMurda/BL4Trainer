@@ -1,0 +1,11 @@
+# Compilation
+bin/
+obj/
+dist*/
+release/
+*.user
+.vs/
+
+# Sauvegardes du jeu (jamais dans le dépôt)
+*.sav
+*.sav.yaml
